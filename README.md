@@ -118,4 +118,3 @@ python -m unittest discover -s tests -v
 ShiftWatch compares one snapshot with another. It does not ingest streams, detect seasonality, adjust for sampling bias, evaluate labels or model performance, infer causal explanations, or automatically retrain a model. Numeric PSI depends on bins derived from reference quantiles; categoricals beyond the configured top reference values are grouped together. See [design](docs/design.md), [metrics](docs/metrics.md), and [known limits](docs/limits.md).
 
 Use the report as a prompt for investigation. A drift alert alone is not a reason to block a person, deny a service, or deploy a new model.
-
